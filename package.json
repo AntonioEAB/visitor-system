@@ -1,0 +1,17 @@
+{
+  "name": "visitor-system",
+  "version": "1.0.0",
+  "description": "Sistema de Gestión de Visitantes - CECyTE Morelos",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "sql.js": "^1.12.0",
+    "express": "^4.18.3",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1"
+  }
+}
