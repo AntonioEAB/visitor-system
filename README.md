@@ -129,6 +129,3 @@ con estado `active`.
 > Se eligió `sql.js` en lugar de `better-sqlite3` para evitar dependencias
 > nativas que requieren Python y compiladores en Windows.
 
----
-
-*Desarrollado por Antonio Enrique Avilés Bartolo Marzo 2026*
